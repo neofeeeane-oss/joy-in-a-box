@@ -1,0 +1,409 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: #e0e0e0;
+  background: #0d0d12;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.header {
+  background: #0a0a0f;
+  box-shadow: 0 2px 15px rgba(0,0,0,0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 1px solid #222;
+}
+
+.top-bar {
+  background: #050508;
+  padding: 8px 0;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.top-bar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.top-links a {
+  color: #888;
+  text-decoration: none;
+  font-size: 0.75rem;
+  margin-right: 20px;
+}
+
+.top-links a:hover {
+  color: #ff6600;
+}
+
+.top-icons {
+  display: flex;
+  gap: 20px;
+}
+
+.top-icons a {
+  color: #888;
+  text-decoration: none;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.top-icons a:hover {
+  color: #ff6600;
+}
+
+.logo-area {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.logo-area a {
+  text-decoration: none;
+}
+
+.logo-area h1 {
+  font-size: 2rem;
+  color: #ff6600;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.logo-area p {
+  color: #888;
+  font-size: 0.8rem;
+}
+
+.nav-menu {
+  background: #0f0f15;
+  border-top: 1px solid #1a1a1a;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.nav-menu ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nav-menu li {
+  position: relative;
+}
+
+.nav-menu a {
+  display: block;
+  padding: 14px 24px;
+  color: #ccc;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+
+.nav-menu a:hover {
+  color: #ff6600;
+  background: #1a1a1a;
+}
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #0f0f15;
+  min-width: 200px;
+  display: none;
+  list-style: none;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  z-index: 100;
+}
+
+.nav-menu li:hover .submenu {
+  display: block;
+}
+
+.submenu li a {
+  padding: 10px 20px;
+  font-size: 0.85rem;
+}
+
+.hero {
+  background: linear-gradient(135deg, #0a0a0f, #151520);
+  text-align: center;
+  padding: 60px 20px;
+  margin-bottom: 40px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  color: #ff6600;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #aaa;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 40px 0;
+}
+
+.product-card {
+  background: #121218;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  transition: transform 0.3s;
+  border: 1px solid #222;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  border-color: #ff6600;
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background: #1a1a22;
+}
+
+.product-card h3 {
+  padding: 15px 15px 5px;
+  color: #fff;
+}
+
+.product-card p {
+  padding: 0 15px;
+  color: #ff6600;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.btn {
+  display: inline-block;
+  background: #ff6600;
+  color: #0a0a0f;
+  padding: 10px 25px;
+  text-decoration: none;
+  border-radius: 30px;
+  margin: 15px 0;
+  transition: all 0.3s;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: #ff5500;
+  transform: scale(1.02);
+}
+
+.mto-section {
+  background: #121218;
+  padding: 50px 0;
+  text-align: center;
+  margin: 40px 0;
+  border-radius: 16px;
+  border: 1px solid #222;
+}
+
+.mto-section h2 {
+  color: #ff6600;
+  margin-bottom: 10px;
+}
+
+.mto-steps {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.step {
+  background: #0a0a0f;
+  padding: 25px;
+  border-radius: 12px;
+  width: 200px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  border: 1px solid #2a2a2a;
+}
+
+.step span {
+  background: #ff6600;
+  color: #0a0a0f;
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  border-radius: 50%;
+  line-height: 40px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.floating-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 999;
+}
+
+.floating-btn {
+  background: #ff6600;
+  color: #0a0a0f;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 24px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  transition: all 0.3s;
+  font-weight: bold;
+}
+
+.floating-btn:hover {
+  transform: scale(1.1);
+  background: #ff5500;
+}
+
+.whatsapp {
+  background: #25D366;
+  color: white;
+}
+
+.whatsapp:hover {
+  background: #128C7E;
+}
+
+.footer {
+  background: #050508;
+  color: #888;
+  padding: 50px 0 20px;
+  margin-top: 50px;
+  border-top: 1px solid #1a1a1a;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.footer h4 {
+  color: #ff6600;
+  margin-bottom: 20px;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer ul li {
+  margin-bottom: 10px;
+}
+
+.footer a {
+  color: #888;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  color: #ff6600;
+}
+
+.newsletter input {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #1a1a22;
+  color: white;
+}
+
+.newsletter button {
+  background: #ff6600;
+  color: #0a0a0f;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.social-links {
+  display: flex;
+  gap: 15px;
+}
+
+.social-links a {
+  font-size: 1.3rem;
+}
+
+.copyright {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #1a1a1a;
+  font-size: 0.8rem;
+}
+
+.media-element {
+  width: 100%;
+  border-radius: 12px;
+  margin: 30px 0;
+}
+
+@media (max-width: 768px) {
+  .nav-menu ul {
+      flex-direction: column;
+      text-align: center;
+  }
+  
+  .submenu {
+      position: static;
+      display: none;
+      width: 100%;
+  }
+  
+  .nav-menu li:hover .submenu {
+      display: block;
+  }
+  
+  .hero h2 {
+      font-size: 1.8rem;
+  }
+  
+  .top-bar .container {
+      flex-direction: column;
+      gap: 10px;
+  }
+}
